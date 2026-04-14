@@ -1,5 +1,9 @@
-# Cascaded-Box-Conveyor-System-PLC-
-In this project, a cascaded box conveyor system was designed and implemented using Mitsubishi’s GX Works software and a Mitsubishi PLC. The aim was to automate the sequential movement of boxes between multiple conveyor belts based on sensor input and logical conditions. 
+Cascaded-Box-Conveyor-System-PLC
+In this project, a cascaded box conveyor system was designed and implemented using Mitsubishi’s GX Works software and a Mitsubishi PLC. The objective was to automate the sequential movement of boxes across multiple conveyor belts based on sensor inputs and specific logical conditions.
 
+Documentation and Files
+Ladder Diagram: The PLC logic design is available in the file named “Ladder Diagram.”
 
-I shared the PLC ladder diagram I created in GX Works under the file name “Ladder Diagram”. All input and output values are included in the “MX_Server_Tags” file. Additionally, the tags I created in GX Works are identical to the ones on the server, and I have shared those as well. To simulate the ladder diagram, I used Factory I/O, and the simulation setup is included in the file named “Conveyor System”.
+Tag Management: All input and output values are documented in the “MX_Server_Tags” file. The tags created within GX Works are identical to those on the server to ensure system consistency.
+
+Simulation: Factory I/O was utilized to simulate the ladder diagram. The complete simulation setup is included in the file titled “Conveyor System.”
